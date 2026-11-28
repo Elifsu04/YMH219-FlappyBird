@@ -1,0 +1,14 @@
+# Visual Studio / .NET derleme çıktıları
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userprefs
+
+# Uygulamanın çalışma anında oluşturduğu dosya
+highscore.txt
+
+# Diğer
+*.log
+Thumbs.db
